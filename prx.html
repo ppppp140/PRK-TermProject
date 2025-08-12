@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRX Esport Team</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    body {
+        background-color: #0a0a0a;
+        color: white;
+        font-family: 'Segoe UI', sans-serif;
+    }
+    .header {
+        background: linear-gradient(90deg, #ff1f3d, #ff6a00);
+        padding: 20px;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+    .team-logo {
+        width: 140px;
+        margin: 15px 0;
+    }
+    .stats {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        margin: 20px 0;
+        font-size: 1.2rem;
+    }
+    .stats div {
+        text-align: center;
+    }
+    .player-card {
+        background-color: #1a1a1a;
+        border-radius: 15px;
+        padding: 15px;
+        text-align: center;
+        border: 2px solid #ff1f3d;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .player-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 20px rgba(255, 31, 61, 0.7);
+    }
+    .player-img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+    .footer {
+        background: linear-gradient(90deg, #ff1f3d, #ff6a00);
+        padding: 10px;
+        text-align: center;
+        margin-top: 30px;
+        font-size: 0.9rem;
+    }
+    .section-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff4655;
+    border-bottom: 2px solid #ff4655;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.coach-video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.coach-card {
+    background: #1a1a1a;
+    border: 2px solid #ff4655;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.coach-img {
+    width: 150px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.coach-info h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.coach-country {
+    font-style: italic;
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+.coach-bio {
+    color: #ddd;
+}
+
+.video-wrapper iframe {
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+.button {
+        padding: 10px 20px;
+        background-color: #ff4655; /* สีฟ้า */
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: sans-serif;
+        font-size: 16px;
+        display: inline-block;
+        margin-top: 20px; /* เพิ่มระยะห่างจากส่วนด้านบน */
+        } 
+    .button:hover {
+        background-color: #b30036;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">PRX Esport Team</div>
+<a href="index.html" class="button">ไปหน้าแรก</a>
+<div class="container text-center">
+    <img src="VCT_x_PRX_Spray.webp" alt="PRX Logo" class="team-logo">
+    <h2>Paper Rex</h2>
+    <p>Valorant Champions 2025 - Regional</p>
+    
+    <div class="stats">
+        <div>
+            <div>AVG. RANK</div>
+            <strong>#1.3</strong>
+        </div>
+        <div>
+            <div>AVG. K/D</div>
+            <strong>1.55</strong>
+        </div>
+        <div>
+            <div>AVG. DMG</div>
+            <strong>2500</strong>
+        </div>
+    </div>
+
+    <div class="row g-4 mt-3">
+        <div class="col-md-4 col-lg-2 offset-lg-1">
+            <div class="player-card">
+                <img src="jing.png" class="player-img" alt="Jinggg">
+                <h5>Jinggg</h5>
+                <small>Singapore</small><br>
+                AVG.K/D: 1.60 <br>
+                AVG.DMG: 2200
+            </div>
+        </div>
+        <div class="col-md-4 col-lg-2">
+            <div class="player-card">
+                <img src="mi.png" class="player-img" alt="Mindfreak">
+                <h5>Mindfreak</h5>
+                <small>Indonesia</small><br>
+                AVG.K/D: 1.40 <br>
+                AVG.DMG: 2100
+            </div>
+        </div>
+        <div class="col-md-4 col-lg-2">
+            <div class="player-card">
+                <img src="for.png" class="player-img" alt="f0rsakeN">
+                <h5>f0rsakeN</h5>
+                <small>Indonesia</small><br>
+                AVG.K/D: 1.75 <br>
+                AVG.DMG: 2300
+            </div>
+        </div>
+        <div class="col-md-4 col-lg-2">
+            <div class="player-card">
+                <img src="67c701797a51d.png" class="player-img" alt="something">
+                <h5>something</h5>
+                <small>Russia</small><br>
+                AVG.K/D: 1.50 <br>
+                AVG.DMG: 2250
+            </div>
+        </div>
+        <div class="col-md-4 col-lg-2">
+            <div class="player-card">
+                <img src="d.png" class="player-img" alt="d4v41">
+                <h5>d4v41</h5>
+                <small>Malaysia</small><br>
+                AVG.K/D: 1.45 <br>
+                AVG.DMG: 2150
+            </div>
+        </div>
+    </div>
+</div>
+<section class="coach-video-section container my-5">
+    <h2 class="section-title">Coach & Highlights</h2>
+    <div class="coach-video-grid">
+        <!-- Coach Card -->
+        <div class="coach-card">
+            <img src="lexz.png" alt="Coach Alecks" class="coach-img">
+            <div class="coach-info">
+                <h3>Coach Alecks</h3>
+                <p class="coach-country">Singapore</p>
+                <p class="coach-bio">Former pro player, now leading PRX to victory.</p>
+            </div>
+        </div>
+
+        <!-- Video -->
+        <div class="video-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/8WYLE-1kbPU?si=IRQv3YZLOV-5pBjL&amp;start=848" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+</section>
+
+<div class="footer">© 2025 Paper Rex Esport</div>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eArena RoV Esport Team</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  :root {
+  --bg: #ffffff; /* พื้นหลังขาว */
+  --card: #ffffff;
+  --gold: #ffd700;
+  --accent: #aa0055;
+  --muted: #555555; /* สีเทาเข้มแทนเทาอ่อน เพื่ออ่านง่าย */
+}
+  body {
+  margin: 0;
+  background: var(--bg);
+  color: #000000; /* ตัวหนังสือหลักเป็นสีดำ */
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.4;
+}
+  .navbar {
+    background: linear-gradient(90deg, var(--gold), var(--accent));
+    padding: 14px 0;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+  }
+  .hero {
+    padding: 32px 16px 24px;
+    text-align: center;
+  }
+  .team-logo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 12px;
+  }
+  .team-name {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 8px 0;
+  }
+  .team-sub {
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .stat {
+    background: var(--card);
+    padding: 10px 14px;
+    border-radius: 8px;
+    min-width: 110px;
+    text-align: center;
+  }
+  .stat .label {
+    font-size: 12px;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .stat .value {
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 4px;
+  }
+  .container-main {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px 60px;
+  }
+  .players {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+  }
+  @media (max-width: 900px) { .players { grid-template-columns: repeat(3,1fr); } }
+  @media (max-width: 600px) { .players { grid-template-columns: repeat(2,1fr); } }
+  .card-player {
+    background: var(--card);
+    padding: 16px;
+    text-align: center;
+    border-radius: 12px;
+    border: 2px solid var(--gold);
+    transition: 0.2s;
+  }
+  .card-player:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(255,215,0,0.4);
+  }
+  .player-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  .player-name {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .player-role, .player-stats {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+  .player-stats strong { color: #555555; }
+
+  /* Coach & Video */
+  .coach-video {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    margin-top: 40px;
+    align-items: start;
+  }
+  @media(max-width: 860px) { .coach-video { grid-template-columns: 1fr; } }
+  .coach-card {
+    background: var(--card);
+    padding: 16px;
+    border-radius: 12px;
+    border: 2px solid var(--gold);
+    text-align: center;
+  }
+  .coach-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  .coach-name {
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+  .coach-role {
+    color: var(--muted);
+    margin: 4px 0;
+  }
+  .coach-bio {
+    color: #555555;
+    font-size: 13px;
+  }
+  .video-box {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .video-box iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: none;
+  }
+
+  footer {
+    margin-top: 40px;
+    background: linear-gradient(90deg, var(--accent), var(--gold));
+    padding: 12px 0;
+    text-align: center;
+    color: #fff;
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+
+  <nav class="navbar">eArena RoV Esport Team</nav>
+
+  <header class="hero">
+    <img src="AMNrIpof.png" alt="eArena Logo" class="team-logo">
+    <div class="team-name">eArena</div>
+    <div class="team-sub">RoV Pro League 2025 Winter</div>
+    <div class="stats">
+      <div class="stat"><div class="label">Avg. Rank</div><div class="value">#1.3</div></div>
+      <div class="stat"><div class="label">Win Rate</div><div class="value">8–2 (80%)</div></div>
+      <div class="stat"><div class="label">Avg. KDA</div><div class="value">5.2</div></div>
+    </div>
+  </header>
+
+  <main class="container-main">
+    <h4 style="color: var(--gold); margin-bottom: 12px; font-weight: 600;">ผู้เล่นปัจจุบัน</h4>
+    <div class="players">
+      <!-- ตัวอย่าง 5 ผู้เล่น -->
+      <div class="card-player">
+        <img src="sry.jpg" alt="SRY" class="player-img">
+        <div class="player-name">SRY</div>
+        <div class="player-role">Top Lane</div>
+        <div class="player-stats">AVG.KDA: <strong>4.8</strong></div>
+      </div>
+      <div class="card-player">
+        <img src="480227243_1221071289380359_7603078809244987860_n.jpg" alt="NBank" class="player-img">
+        <div class="player-name">NBank</div>
+        <div class="player-role">Jungler</div>
+        <div class="player-stats">AVG.KDA: <strong>5.6</strong></div>
+      </div>
+      <div class="card-player">
+        <img src="qq.jpg" alt="QQ" class="player-img">
+        <div class="player-name">QQ</div>
+        <div class="player-role">Middle</div>
+        <div class="player-stats">AVG.KDA: <strong>6.1</strong></div>
+      </div>
+      <div class="card-player">
+        <img src="493831533_659676416846453_6553780671771872399_n.jpg" alt="Negan" class="player-img">
+        <div class="player-name">Negan</div>
+        <div class="player-role">Bottom Lane</div>
+        <div class="player-stats">AVG.KDA: <strong>4.9</strong></div>
+      </div>
+      <div class="card-player">
+        <img src="pitcu.jpg" alt="Pichu" class="player-img">
+        <div class="player-name">Pichu</div>
+        <div class="player-role">Roamer</div>
+        <div class="player-stats">AVG.KDA: <strong>5.3</strong></div>
+      </div>
+    </div>
+
+    <!-- Coach & Video -->
+    <div class="coach-video">
+      <div class="coach-card">
+        <img src="480274769_1221066666047488_2970960045362072348_n.jpg" alt="TNK Coach" class="coach-img">
+        <div class="coach-name">Coach TNK</div>
+        <div class="coach-role">Head Coach</div>
+        <p class="coach-bio">โค้ช Trai “TNK” Akaravinak – แชมป์ RPL Winter 2024, มีประสบการณ์นำทีมระดับชนะเลิศ ROL Pro League</p>
+      </div>
+      <div class="video-box">
+        <iframe width="600" height="500" src="https://www.youtube.com/embed/5GqfZO9v31o?si=D-5qeGaEEpY6FNkX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2025 eArena Esports</footer>
+</body>
+</html>

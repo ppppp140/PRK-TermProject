@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>รวมทีม Esport</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS ของ Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <style>
+    body {
+      position: relative;
+      z-index: 1;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('bg.png'); /* เปลี่ยนเป็นไฟล์ของคุณ */
+      background-size: cover;
+      background-position: center;
+      opacity: 0.2;
+      z-index: -1;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+<!-- ปุ่มเล่นเพลง -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const audio = document.getElementById('myAudio');
+    const button = document.getElementById('playMusicButton');
+    button.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        button.textContent = 'ปิดเพลง';
+      } else {
+        audio.pause();
+        button.textContent = 'เปิดเพลง';
+      }
+    });
+  });
+</script>
+
+<button id="playMusicButton" class="m-4 px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700">เปิดเพลง</button>
+<audio id="myAudio" src="vct.mp3" loop></audio>
+
+<!-- Header -->
+<header class="bg-gray-800 p-6 text-center text-3xl font-bold">
+  รวมทีม Esport
+</header>
+
+<!-- Counter -->
+<a href='http://www.freevisitorcounters.com'>Freevisitorcounters</a>
+<script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=fd88349c954ac60b1f3fd926aa3fdcbb68583b31'></script>
+<script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1374429/t/0"></script>
+
+<!-- Carousel Swiper -->
+<div class="swiper mySwiper max-w-6xl mx-auto p-10">
+  <div class="swiper-wrapper">
+
+    <!-- การ์ดทีม 1 -->
+    <div class="swiper-slide">
+      <a href="advice.html" class="group block rounded-xl overflow-hidden shadow-lg bg-gray-800 hover:bg-gray-700 transition transform hover:scale-105">
+        <div class="h-60 bg-cover bg-center relative" style="background-image: url('20.png');">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+            <img src="Advice_ESPORTS_allmode.png" alt="Advice Logo" class="w-20 h-20 rounded-full shadow-lg">
+          </div>
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-bold text-white">Advice Esport</h2>
+          <p class="text-gray-400">FC Online</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- การ์ดทีม 2 -->
+    <div class="swiper-slide">
+      <a href="geng.html" class="group block rounded-xl overflow-hidden shadow-lg bg-gray-800 hover:bg-gray-700 transition transform hover:scale-105">
+        <div class="h-60 bg-cover bg-center relative" style="background-image: url('g.png');">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+            <img src="11.png" alt="GenG Logo" class="w-20 h-20 rounded-full shadow-lg">
+          </div>
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-bold text-white">Gen.G Esport</h2>
+          <p class="text-gray-400">League of Legends</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- การ์ดทีม 3 -->
+    <div class="swiper-slide">
+      <a href="earena.html" class="group block rounded-xl overflow-hidden shadow-lg bg-gray-800 hover:bg-gray-700 transition transform hover:scale-105">
+        <div class="h-60 bg-cover bg-center relative" style="background-image: url('2.jpg');">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+            <img src="AMNrIpof.png" alt="GenG Logo" class="w-20 h-20 rounded-full shadow-lg">
+          </div>
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-bold text-white">eArena</h2>
+          <p class="text-gray-400">PUBG</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="swiper-slide">
+      <a href="evos.html" class="group block rounded-xl overflow-hidden shadow-lg bg-gray-800 hover:bg-gray-700 transition transform hover:scale-105">
+        <div class="h-60 bg-cover bg-center relative" style="background-image: url('1.jpg');">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+            <img src="EVOS_Esports_allmode.png" alt="evos Logo" class="w-20 h-20 rounded-full shadow-lg">
+          </div>
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-bold text-white">EVOS Esport</h2>
+          <p class="text-gray-400">FREE FIRE</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="swiper-slide">
+      <a href="prx.html" class="group block rounded-xl overflow-hidden shadow-lg bg-gray-800 hover:bg-gray-700 transition transform hover:scale-105">
+        <div class="h-60 bg-cover bg-center relative" style="background-image: url('Valorant_VCTPacific2023_Week5Day1_PRX_f0rsakeN_Something_Jinggg-1.jpg');">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+            <img src="VCT_x_PRX_Spray.webp" alt="GenG Logo" class="w-20 h-20 rounded-full shadow-lg">
+          </div>
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-bold text-white">Paper Rex Esports</h2>
+          <p class="text-gray-400">Valorant</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="swiper-slide">
+      <a href="erenaROV.html" class="group block rounded-xl overflow-hidden shadow-lg bg-gray-800 hover:bg-gray-700 transition transform hover:scale-105">
+        <div class="h-60 bg-cover bg-center relative" style="background-image: url('eabg.png');">
+          <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+            <img src="AMNrIpof.png" alt="GenG Logo" class="w-20 h-20 rounded-full shadow-lg">
+          </div>
+        </div>
+        <div class="p-4 text-center">
+          <h2 class="text-xl font-bold text-white">eArena Esport</h2>
+          <p class="text-gray-400">ROV</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- เพิ่มการ์ดทีมอื่นได้ตามต้องการ -->
+
+  </div>
+
+  <!-- ปุ่มเลื่อน -->
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+  <!-- จุดบอกตำแหน่ง -->
+  <div class="swiper-pagination"></div>
+</div>
+
+<!-- JS ของ Swiper -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+      0: { slidesPerView: 1 },
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    }
+  });
+</script>
+
+</body>
+</html>

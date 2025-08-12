@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Advice Esport | FC Online</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            position: relative;
+            z-index: 1; /* ทำให้เนื้อหาอยู่ด้านบนของพื้นหลัง */
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('images.jpg'); /* เปลี่ยนเป็นชื่อไฟล์ภาพของคุณ */
+            background-size: cover;
+            background-position: center;
+            opacity: 0.2; /* ปรับความจางของภาพ (0.0-1.0) */
+            z-index: -1; /* ทำให้พื้นหลังอยู่ด้านหลังเนื้อหา */
+        }
+        .button {
+        padding: 10px 20px;
+        background-color: #0f3f74; /* สีฟ้า */
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-family: sans-serif;
+        font-size: 16px;
+        display: inline-block;
+        margin-top: 20px; /* เพิ่มระยะห่างจากส่วนด้านบน */
+        } 
+    .button:hover {
+        background-color: #0056b3;
+    }
+    .button-container {
+  display: flex;
+  justify-content: flex-start; /* ชิดซ้าย */
+}
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+  <!-- Header -->
+  <header class="bg-gray-800 p-6 text-center">
+    <h1 class="text-3xl font-bold">ทีม Advice Esport</h1>
+    <p class="text-gray-400 mt-2">เกม: FC Online</p>
+  </header>
+<a href="index.html" class="button">ไปหน้าแรก</a>
+
+  <!-- โลโก้ทีม -->
+  <section class="flex flex-col items-center mt-10" data-aos="fade-down">
+    <img src="Advice_ESPORTS_allmode.png" alt="Advice Esport Logo" class="w-32 h-32 rounded-full shadow-lg">
+    <h2 class="text-2xl font-semibold mt-4">สโมสร Esport ชั้นนำของไทย</h2>
+    <p class="text-gray-400 mt-2 text-center max-w-xl">
+      Advice Esport เป็นหนึ่งในทีมชั้นนำของประเทศไทยในเกม FC Online ด้วยผู้เล่นมืออาชีพ
+      และการสนับสนุนจากสปอนเซอร์รายใหญ่ ทีมนี้มีเป้าหมายสู่เวทีระดับโลก
+    </p>
+  </section>
+
+  <!-- สมาชิกทีม -->
+  <section class="mt-14 px-6 max-w-6xl mx-auto">
+    <h3 class="text-xl font-bold mb-6" data-aos="fade-right">สมาชิกทีม</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      
+      <!-- สมาชิก 1 -->
+      <div class="bg-gray-800 p-4 rounded-lg shadow-lg text-center" data-aos="fade-up">
+        <img src="JubJub.png" alt="ผู้เล่น 1" class="w-24 h-24 rounded-full mx-auto mb-4">
+        <h4 class="text-lg font-semibold">JubJub</h4>
+        <p class="text-gray-400 text-sm">การจ่ายบอลแม่นยำสูง
+	อ่านเกมเร็ว
+	</p>
+      </div>
+
+      <!-- สมาชิก 2 -->
+      <div class="bg-gray-800 p-4 rounded-lg shadow-lg text-center" data-aos="fade-up" data-aos-delay="100">
+        <img src="keane.png" alt="ผู้เล่น 2" class="w-24 h-24 rounded-full mx-auto mb-4">
+        <h4 class="text-lg font-semibold">TDkeane</h4>
+        <p class="text-gray-400 text-sm">จบสกอร์เฉียบคมมาก ต่อบอลเก่ง</p>
+      </div>
+
+      <!-- สมาชิก 3 -->
+      <div class="bg-gray-800 p-4 rounded-lg shadow-lg text-center" data-aos="fade-up" data-aos-delay="200">
+        <img src="Michael.png" alt="ผู้เล่น 3" class="w-24 h-24 rounded-full mx-auto mb-4">
+        <h4 class="text-lg font-semibold">Michael04</h4>
+        <p class="text-gray-400 text-sm">แย่งบอลได้เด็ดขาด อ่านเกมรับดี ปิดทางคู่ต่อสู้</p>
+      </div>
+
+      <!-- เพิ่มสมาชิกได้ตามต้องการ -->
+    </div>
+  </section>
+ <section class="max-w-4xl mx-auto mt-10 p-6 bg-gray-800 rounded-xl shadow-lg">
+  <h2 class="text-2xl font-bold text-yellow-400 mb-4 text-center">🏆 รางวัลที่เคยได้รับ</h2>
+  
+  <div class="overflow-x-auto">
+    <table class="min-w-full text-center border border-gray-700">
+      <thead class="bg-gray-700 text-white">
+        <tr>
+          <th class="py-3 px-4 border-b border-gray-600">ปี</th>
+          <th class="py-3 px-4 border-b border-gray-600">รายการ</th>
+          <th class="py-3 px-4 border-b border-gray-600">อันดับ</th>
+          <th class="py-3 px-4 border-b border-gray-600">เงินรางวัล</th>
+        </tr>
+      </thead>
+      <tbody class="bg-gray-900 text-gray-300">
+        <tr class="hover:bg-gray-700">
+          <td class="py-3 px-4 border-b border-gray-700">2025</td>
+          <td class="py-3 px-4 border-b border-gray-700">Pro League Summer 2025 Overdrive</td>
+          <td class="py-3 px-4 border-b border-gray-700">แชมป์</td>
+          <td class="py-3 px-4 border-b border-gray-700">฿400,000</td>
+        </tr>
+        <tr class="hover:bg-gray-700">
+          <td class="py-3 px-4 border-b border-gray-700">2024</td>
+          <td class="py-3 px-4 border-b border-gray-700">FC Online ระดับโลก</td>
+          <td class="py-3 px-4 border-b border-gray-700">รองชนะเลิศการแข่งขัน</td>
+          <td class="py-3 px-4 border-b border-gray-700">฿1,500,00</td>
+        </tr>
+        <tr class="hover:bg-gray-700">
+          <td class="py-3 px-4 border-b border-gray-700">2022</td>
+          <td class="py-3 px-4 border-b border-gray-700">Advice Pro League</td>
+          <td class="py-3 px-4 border-b border-gray-700">แชมป์</td>
+          <td class="py-3 px-4 border-b border-gray-700">฿80,000</td>
+        </tr>
+      </tbody>
+    </table>
+    <center><iframe width="560" height="315" src="https://www.youtube.com/embed/BCRyEQU7TK4?si=LD7mHNXZROP4xeVe&amp;start=65" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+  </div>
+</section>
+
+
+
+  <!-- AOS Animation Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
